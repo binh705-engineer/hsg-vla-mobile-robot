@@ -1,0 +1,8 @@
+# Lõi (benchmark, policy, chạy robot thật): đủ để chạy chạy khô và benchmark offline
+numpy==1.26.4
+scipy==1.15.3
+pillow
+pyyaml
+pytest
+# Tuỳ chọn, chỉ cần khi dựng scene graph bằng detector (OWLv2) hoặc chạy server VLM (Qwen3-VL-4B):
+# torch>=2.5  transformers>=4.57  accelerate
