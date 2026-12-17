@@ -11,7 +11,7 @@ Repo này chứa toàn bộ code: benchmark, baseline, policy học được, m�
 ## 1. Kiến trúc trong một hình
 
 ```
- Câu lệnh tiếng Anh
+   Instruction
         │
         ▼
  ┌──────────────┐   "bench near room 212"  →  [{category: bench, relation: near, landmark: room 212}]
