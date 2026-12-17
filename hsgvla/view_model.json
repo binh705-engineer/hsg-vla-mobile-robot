@@ -1,0 +1,196 @@
+{
+ "fov_half_deg": 40.0,
+ "max_range": 8.0,
+ "dist_bins": [
+  0,
+  2,
+  4,
+  6,
+  8
+ ],
+ "p_detect": [
+  0.7107,
+  0.802,
+  0.7414,
+  0.7135
+ ],
+ "detect_mult": {
+  "plant": 1.015,
+  "cabinet": 0.813,
+  "chair": 1.175,
+  "bench": 1.129,
+  "shelf": 0.903,
+  "trash_bin": 1.106,
+  "notice_board": 0.371,
+  "table": 0.994,
+  "recycle_bin": 0.935
+ },
+ "det_confusion": {
+  "plant": {
+   "plant": 0.9916,
+   "trash_bin": 0.0084
+  },
+  "cabinet": {
+   "cabinet": 0.5783,
+   "chair": 0.0739,
+   "plant": 0.0304,
+   "recycle_bin": 0.0304,
+   "table": 0.013,
+   "trash_bin": 0.2739
+  },
+  "chair": {
+   "chair": 0.9819,
+   "recycle_bin": 0.006,
+   "table": 0.006,
+   "trash_bin": 0.006
+  },
+  "bench": {
+   "bench": 0.4992,
+   "chair": 0.496,
+   "trash_bin": 0.0048
+  },
+  "shelf": {
+   "chair": 0.1868,
+   "plant": 0.033,
+   "shelf": 0.7802
+  },
+  "trash_bin": {
+   "chair": 0.049,
+   "trash_bin": 0.951
+  },
+  "notice_board": {
+   "notice_board": 1.0
+  },
+  "table": {
+   "chair": 0.0568,
+   "table": 0.9432
+  },
+  "recycle_bin": {
+   "chair": 0.12,
+   "recycle_bin": 0.76,
+   "trash_bin": 0.12
+  }
+ },
+ "counts": {
+  "views": 1563,
+  "per_bin": [
+   605,
+   510,
+   263,
+   185
+  ],
+  "per_cat": {
+   "plant": 391,
+   "cabinet": 186,
+   "chair": 281,
+   "bench": 372,
+   "shelf": 66,
+   "trash_bin": 60,
+   "notice_board": 97,
+   "table": 58,
+   "recycle_bin": 52
+  },
+  "hits_per_cat": {
+   "plant": 296,
+   "cabinet": 112,
+   "chair": 247,
+   "bench": 314,
+   "shelf": 44,
+   "trash_bin": 50,
+   "notice_board": 24,
+   "table": 43,
+   "recycle_bin": 36
+  },
+  "seat": {
+   "bench": {
+    "bench": 123,
+    "chair": 15
+   },
+   "chair": {
+    "chair": 86
+   }
+  }
+ },
+ "sources": [
+  "results/camera/test_layout_000",
+  "results/camera/test_layout_001",
+  "results/camera/test_layout_002",
+  "results/camera/test_world_000",
+  "results/camera/test_world_001",
+  "results/camera/test_world_002",
+  "results/vlm_crops/qwen3vl4b/crops.jsonl",
+  "results/vlm_seat/qwen3vl4b/crops.jsonl"
+ ],
+ "vlm_confusion": {
+  "plant": {
+   "plant": 1.0
+  },
+  "chair": {
+   "chair": 1.0
+  },
+  "cabinet": {
+   "bench": 0.03,
+   "cabinet": 0.85,
+   "plant": 0.03,
+   "trash_bin": 0.09
+  },
+  "door": {
+   "cabinet": 0.0349,
+   "door": 0.9651
+  },
+  "bench": {
+   "bench": 0.8885,
+   "chair": 0.1115
+  },
+  "shelf": {
+   "shelf": 1.0
+  },
+  "notice_board": {
+   "notice_board": 1.0
+  },
+  "table": {
+   "chair": 0.3276,
+   "table": 0.6724
+  },
+  "recycle_bin": {
+   "chair": 0.1429,
+   "recycle_bin": 0.0286,
+   "trash_bin": 0.8286
+  },
+  "trash_bin": {
+   "chair": 0.8333,
+   "trash_bin": 0.1667
+  }
+ },
+ "color_confusion": {
+  "red": {
+   "brown": 0.0181,
+   "gray": 0.1386,
+   "none": 0.0301,
+   "red": 0.8133
+  },
+  "brown": {
+   "brown": 1.0
+  },
+  "green": {
+   "gray": 0.1471,
+   "green": 0.8529
+  },
+  "yellow": {
+   "gray": 0.1324,
+   "yellow": 0.8676
+  },
+  "blue": {
+   "blue": 1.0
+  },
+  "white": {
+   "gray": 0.7778,
+   "red": 0.1852,
+   "white": 0.037
+  },
+  "gray": {
+   "blue": 0.5,
+   "gray": 0.5
+  }
+ }
+}

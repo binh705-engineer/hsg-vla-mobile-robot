@@ -1,0 +1,157 @@
+{
+  "version": "bench_v0",
+  "built": "2026-12-11 23:09:28",
+  "world": "/home/binh/Downloads/skid_robot_v2/src/description/worlds/hallway_manual_v7_fixed.world",
+  "splits": {
+    "train": {
+      "layouts": 40,
+      "per_layout": 30,
+      "seed_base": 1000,
+      "layout_cfg": {},
+      "gen_cfg": {}
+    },
+    "val": {
+      "layouts": 15,
+      "per_layout": 20,
+      "seed_base": 2000,
+      "layout_cfg": {},
+      "gen_cfg": {}
+    },
+    "test_layout": {
+      "layouts": 20,
+      "per_layout": 15,
+      "seed_base": 3000,
+      "layout_cfg": {},
+      "gen_cfg": {}
+    },
+    "test_phrasing": {
+      "layouts": 20,
+      "per_layout": 15,
+      "seed_base": 4000,
+      "layout_cfg": {},
+      "gen_cfg": {
+        "pool": "heldout"
+      }
+    },
+    "test_world": {
+      "layouts": 20,
+      "per_layout": 20,
+      "seed_base": 5000,
+      "layout_cfg": {
+        "regions": [
+          "north",
+          "junction"
+        ],
+        "room_pool": [
+          201,
+          240
+        ]
+      },
+      "gen_cfg": {
+        "target_region": "north"
+      }
+    },
+    "test_combo": {
+      "layouts": 20,
+      "per_layout": 15,
+      "seed_base": 6000,
+      "layout_cfg": {},
+      "gen_cfg": {
+        "combos_mode": "require",
+        "level_weights": {
+          "2": 0.3,
+          "3": 0.5,
+          "4": 0.2
+        }
+      }
+    }
+  },
+  "counts": {
+    "train": {
+      "n": 1120,
+      "levels": {
+        "5": 160,
+        "1": 160,
+        "3": 480,
+        "4": 160,
+        "2": 160
+      },
+      "langs": {
+        "en": 578,
+        "vi": 542
+      }
+    },
+    "val": {
+      "n": 300,
+      "levels": {
+        "1": 45,
+        "4": 45,
+        "5": 45,
+        "3": 120,
+        "2": 45
+      },
+      "langs": {
+        "vi": 143,
+        "en": 157
+      }
+    },
+    "test_layout": {
+      "n": 280,
+      "levels": {
+        "2": 40,
+        "4": 40,
+        "1": 40,
+        "5": 40,
+        "3": 120
+      },
+      "langs": {
+        "vi": 143,
+        "en": 137
+      }
+    },
+    "test_phrasing": {
+      "n": 280,
+      "levels": {
+        "1": 40,
+        "5": 40,
+        "2": 40,
+        "4": 40,
+        "3": 120
+      },
+      "langs": {
+        "vi": 151,
+        "en": 129
+      }
+    },
+    "test_world": {
+      "n": 352,
+      "levels": {
+        "5": 30,
+        "2": 42,
+        "1": 60,
+        "3": 160,
+        "4": 60
+      },
+      "langs": {
+        "en": 174,
+        "vi": 178
+      }
+    },
+    "test_combo": {
+      "n": 258,
+      "levels": {
+        "3": 122,
+        "2": 76,
+        "4": 60
+      },
+      "langs": {
+        "vi": 131,
+        "en": 127
+      }
+    }
+  },
+  "sha256": {
+    "layouts.jsonl": "f937de2ae43f0db5a649588628a0262153e9c90173357adf64a7f616832b2d21",
+    "instructions.jsonl": "da472b7fef0dc5a1ae88a24ced063b526d862895e72e4c887e4c9900b1820cd4"
+  }
+}

@@ -1,0 +1,980 @@
+{
+  "frame": "world",
+  "world_file": "/home/binh/Downloads/skid_robot_v2/src/description/worlds/hallway_manual_v7_fixed.world",
+  "num_objects": 27,
+  "objects": [
+    {
+      "entity": "display_shelf_01",
+      "link_name": "display_shelf_01::body",
+      "collision_box": {
+        "link": "body",
+        "size": [
+          1.1,
+          0.4,
+          1.72
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.86,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -6.249919996926657,
+        8.922659964030501,
+        0.014995200077800369
+      ],
+      "link_world_quaternion_xyzw": [
+        -3.2140605749485467e-06,
+        3.213871526728263e-06,
+        0.7070833364216703,
+        0.7071302251595103
+      ],
+      "collision_center_world": [
+        -6.24991999689738,
+        8.922667781833635,
+        0.8749952000422667
+      ]
+    },
+    {
+      "entity": "room_door_101",
+      "link_name": "room_door_101::body",
+      "collision_box": {
+        "link": "body",
+        "size": [
+          0.9,
+          0.12,
+          2.1
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          1.05,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        7.06288,
+        0.456037,
+        -0.032034
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.0016311386295255264,
+        -0.0054636021370976515,
+        -0.024201487408348373,
+        0.9996908404330223
+      ],
+      "collision_center_world": [
+        7.051492882234431,
+        0.4597390094560505,
+        1.0178977257207635
+      ]
+    },
+    {
+      "entity": "room_door_102",
+      "link_name": "room_door_102::body",
+      "collision_box": {
+        "link": "body",
+        "size": [
+          0.9,
+          0.12,
+          2.1
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          1.05,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -13.5755,
+        1.24276,
+        0.007714
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0016204568675851087,
+        0.002716340063421728,
+        -0.008803201513807394,
+        0.9999562486725644
+      ],
+      "collision_center_world": [
+        -13.569825892375665,
+        1.2393069732352509,
+        1.0576929907940202
+      ]
+    },
+    {
+      "entity": "notice_board_01",
+      "link_name": "notice_board_01::body",
+      "collision_box": {
+        "link": "body",
+        "size": [
+          1.2,
+          0.1,
+          0.8
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          1.45,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -10.9325,
+        1.16592,
+        0.284634
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.00017272975800556862,
+        0.0003563634624504258,
+        -0.004973417072211729,
+        0.999987554068619
+      ],
+      "collision_center_world": [
+        -10.931464067555522,
+        1.166415770265875,
+        1.7346335451915889
+      ]
+    },
+    {
+      "entity": "notice_board_01_clone",
+      "link_name": "notice_board_01_clone::body",
+      "collision_box": {
+        "link": "body",
+        "size": [
+          1.2,
+          0.1,
+          0.8
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          1.45,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        13.7818,
+        -0.710866,
+        0.271463
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.00037618281440522053,
+        0.00012408354572176363,
+        -0.7215026100261411,
+        0.6924116021668253
+      ],
+      "collision_center_world": [
+        13.782836267930495,
+        -0.7103702544449219,
+        1.721462544960315
+      ]
+    },
+    {
+      "entity": "waiting_bench_steel",
+      "link_name": "waiting_bench_steel::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.8,
+          0.425418,
+          0.648651
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.324326,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -2.92755,
+        11.4756,
+        0.002144
+      ],
+      "link_world_quaternion_xyzw": [
+        -7.870547290092575e-05,
+        0.0004739170966854424,
+        0.718918228706643,
+        0.695094489721604
+      ],
+      "collision_center_world": [
+        -2.927373025444562,
+        11.475856486977214,
+        0.3264698502963297
+      ]
+    },
+    {
+      "entity": "waiting_bench_steel_clone",
+      "link_name": "waiting_bench_steel_clone::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.8,
+          0.425418,
+          0.648651
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.324326,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -2.99525,
+        13.477,
+        0.002005
+      ],
+      "link_world_quaternion_xyzw": [
+        -7.870547290092575e-05,
+        0.0004739170966854424,
+        0.718918228706643,
+        0.695094489721604
+      ],
+      "collision_center_world": [
+        -2.9950730254445617,
+        13.477256486977215,
+        0.3263308502963297
+      ]
+    },
+    {
+      "entity": "kolva_cabinet",
+      "link_name": "kolva_cabinet::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.53465,
+          0.333468,
+          0.790487
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.395244,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -6.1227,
+        11.1926,
+        -0.005293
+      ],
+      "link_world_quaternion_xyzw": [
+        0.00034599049039154656,
+        -0.0018047932488271352,
+        0.7177577431453738,
+        0.6962904890681543
+      ],
+      "collision_center_world": [
+        -6.123497067247718,
+        11.19138556204732,
+        0.3899483305314383
+      ]
+    },
+    {
+      "entity": "kolva_cabinet_clone",
+      "link_name": "kolva_cabinet_clone::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.53465,
+          0.333468,
+          0.790487
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.395244,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -6.06381,
+        15.2232,
+        -0.001489
+      ],
+      "link_world_quaternion_xyzw": [
+        0.00034599049039154656,
+        -0.0018047932488271352,
+        0.7177577431453738,
+        0.6962904890681543
+      ],
+      "collision_center_world": [
+        -6.064607067247718,
+        15.221985562047319,
+        0.39375233053143827
+      ]
+    },
+    {
+      "entity": "kolva_cabinet_0",
+      "link_name": "kolva_cabinet_0::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.53465,
+          0.333468,
+          0.790487
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.395244,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        5.35969,
+        0.260012,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        5.35969,
+        0.260012,
+        0.395244
+      ]
+    },
+    {
+      "entity": "tall_potted_house_plant",
+      "link_name": "tall_potted_house_plant::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.29738,
+          1.25258,
+          1.60687
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.803434,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        0.872585,
+        -1.63706,
+        -0.366246
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        0.872585,
+        -1.63706,
+        0.43718799999999997
+      ]
+    },
+    {
+      "entity": "tall_potted_house_plant_clone",
+      "link_name": "tall_potted_house_plant_clone::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.29738,
+          1.25258,
+          1.60687
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.803434,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        3.62587,
+        -1.8281,
+        -0.345299
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        3.62587,
+        -1.8281,
+        0.45813499999999996
+      ]
+    },
+    {
+      "entity": "tall_potted_house_plant_clone_0",
+      "link_name": "tall_potted_house_plant_clone_0::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.29738,
+          1.25258,
+          1.60687
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.803434,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        8.06884,
+        -1.86199,
+        -0.344747
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        8.06884,
+        -1.86199,
+        0.45868699999999996
+      ]
+    },
+    {
+      "entity": "tall_potted_house_plant_0",
+      "link_name": "tall_potted_house_plant_0::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.29738,
+          1.25258,
+          1.60687
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.803434,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -12.5652,
+        0.8013,
+        -0.254003
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        -12.5652,
+        0.8013,
+        0.549431
+      ]
+    },
+    {
+      "entity": "tall_potted_house_plant_clone_1",
+      "link_name": "tall_potted_house_plant_clone_1::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.29738,
+          1.25258,
+          1.60687
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.803434,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -14.5943,
+        0.934598,
+        -0.280933
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        -14.5943,
+        0.934598,
+        0.522501
+      ]
+    },
+    {
+      "entity": "tall_potted_house_plant_clone_2",
+      "link_name": "tall_potted_house_plant_clone_2::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          1.29738,
+          1.25258,
+          1.60687
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.803434,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -16.9534,
+        -6.96063,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        -16.9534,
+        -6.96063,
+        0.803434
+      ]
+    },
+    {
+      "entity": "eames_chair_white",
+      "link_name": "eames_chair_white::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.488128,
+          0.457504,
+          0.741247
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.370623,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -17.0129,
+        -4.03003,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0027009214882827,
+        -0.013608256731917037,
+        0.9807737553300131,
+        0.19465446624132743
+      ],
+      "collision_center_world": [
+        -17.012899937023523,
+        -4.0403128369118395,
+        0.3704803252455392
+      ]
+    },
+    {
+      "entity": "eames_chair_yellow",
+      "link_name": "eames_chair_yellow::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.488128,
+          0.457504,
+          0.741247
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.370623,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -16.3142,
+        -4.66902,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.00811985986330611,
+        0.003805397689687327,
+        0.4243511526832337,
+        0.9054533041745635
+      ],
+      "collision_center_world": [
+        -16.314200045943014,
+        -4.662373262803727,
+        0.37056339405510846
+      ]
+    },
+    {
+      "entity": "eames_chair_white_0",
+      "link_name": "eames_chair_white_0::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.488128,
+          0.457504,
+          0.741247
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.370623,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -16.9602,
+        -4.54158,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.010910182734339456,
+        0.009877387577926403,
+        0.9973110517064973,
+        0.07179186076025168
+      ],
+      "collision_center_world": [
+        -16.967739754015046,
+        -4.53369752323996,
+        0.3704624499170193
+      ]
+    },
+    {
+      "entity": "eames_chair_red",
+      "link_name": "eames_chair_red::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.488128,
+          0.457504,
+          0.741247
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.370623,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -16.9057,
+        -6.28788,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.003306403849994004,
+        -0.02900148326632548,
+        -0.9931409340610878,
+        0.11322131757846673
+      ],
+      "collision_center_world": [
+        -16.90569989706997,
+        -6.266252728033529,
+        0.36999144481498175
+      ]
+    },
+    {
+      "entity": "eames_chair_white_0_clone",
+      "link_name": "eames_chair_white_0_clone::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.488128,
+          0.457504,
+          0.741247
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.370623,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -16.1967,
+        -6.10726,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        0.004253752146674241,
+        -0.0055385965344494905,
+        -0.7519822218249974,
+        0.6591463931481715
+      ],
+      "collision_center_world": [
+        -16.20177715848709,
+        -6.1062511043436185,
+        0.3705868490924246
+      ]
+    },
+    {
+      "entity": "eiffel_32_round_dining_table",
+      "link_name": "eiffel_32_round_dining_table::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.799218,
+          0.799213,
+          0.723627
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.361814,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -16.5044,
+        -5.39146,
+        -0.183869
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        -16.5044,
+        -5.39146,
+        0.17794500000000002
+      ]
+    },
+    {
+      "entity": "waiting_bench_steel_original",
+      "link_name": "waiting_bench_steel_original::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.424686,
+          1.8,
+          0.64963
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.324815,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -16.8417,
+        -1.96056,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        -16.8417,
+        -1.96056,
+        0.324815
+      ]
+    },
+    {
+      "entity": "waiting_bench_steel_original_clone",
+      "link_name": "waiting_bench_steel_original_clone::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.424686,
+          1.8,
+          0.64963
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.324815,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        -18.0842,
+        0.247187,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "collision_center_world": [
+        -18.0842,
+        0.247187,
+        0.324815
+      ]
+    },
+    {
+      "entity": "waiting_bench_steel_original_0",
+      "link_name": "waiting_bench_steel_original_0::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.424686,
+          1.8,
+          0.64963
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.324815,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        2.28928,
+        -1.67735,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.0021094298552006836,
+        -0.0022590031564713522,
+        0.6987580488252056,
+        0.7153514076399212
+      ],
+      "collision_center_world": [
+        2.287272667870567,
+        -1.6773951577442676,
+        0.32480879422130843
+      ]
+    },
+    {
+      "entity": "waiting_bench_steel_original_0_clone",
+      "link_name": "waiting_bench_steel_original_0_clone::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.424686,
+          1.8,
+          0.64963
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.324815,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        6.60102,
+        -1.72498,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.0021094298552006836,
+        -0.0022590031564713522,
+        0.6987580488252056,
+        0.7153514076399212
+      ],
+      "collision_center_world": [
+        6.599012667870567,
+        -1.7250251577442677,
+        0.32480879422130843
+      ]
+    },
+    {
+      "entity": "waiting_bench_steel_original_0_clone_0",
+      "link_name": "waiting_bench_steel_original_0_clone_0::link",
+      "collision_box": {
+        "link": "link",
+        "size": [
+          0.424686,
+          1.8,
+          0.64963
+        ],
+        "local_pose": [
+          0.0,
+          0.0,
+          0.324815,
+          0.0,
+          -0.0,
+          0.0
+        ]
+      },
+      "link_world_position": [
+        9.91188,
+        -1.87587,
+        0.0
+      ],
+      "link_world_quaternion_xyzw": [
+        -0.0021094298552006836,
+        -0.0022590031564713522,
+        0.6987580488252056,
+        0.7153514076399212
+      ],
+      "collision_center_world": [
+        9.909872667870566,
+        -1.8759151577442676,
+        0.32480879422130843
+      ]
+    }
+  ],
+  "unsupported": []
+}

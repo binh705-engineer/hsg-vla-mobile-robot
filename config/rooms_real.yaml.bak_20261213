@@ -1,0 +1,44 @@
+description: Room landmarks on the real map, from annotate_rooms.py.
+map: /home/binh/Downloads/skid_robot_v2/src/mapping/map/t2_real/hallway_map.yaml
+frame: map
+rooms:
+- number: '210'
+  door_entity: null
+  door:
+    x: 7.5
+    y: 0.58
+  approach:
+    x: 7.447
+    y: -0.218
+    yaw: 1.5047
+  region: east
+- number: '211'
+  door_entity: null
+  door:
+    x: -6.48
+    y: 13.07
+  approach:
+    x: -5.682
+    y: 13.122
+    yaw: -3.0768
+  region: north
+- number: '213'
+  door_entity: null
+  door:
+    x: -13.08
+    y: 1.38
+  approach:
+    x: -13.082
+    y: 0.58
+    yaw: 1.5686
+  region: west
+- number: '212'
+  door_entity: null
+  door:
+    x: -15.83
+    y: 2.74
+  approach:
+    x: -15.883
+    y: 1.942
+    yaw: 1.5046
+  region: west

@@ -1,0 +1,635 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "success_distance_m": 1.9
+  },
+  "tasks": [
+    {
+      "task_id": "T001",
+      "level": 1,
+      "instruction": "Go to the round table.",
+      "instruction_variants": [
+        "Approach the round table.",
+        "Make your way to the round table."
+      ],
+      "max_steps": 8,
+      "stages": [
+        {
+          "target_entities": [
+            "eiffel_32_round_dining_table"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T002",
+      "level": 1,
+      "instruction": "Go to a waiting bench.",
+      "instruction_variants": [
+        "Find a waiting bench and approach it.",
+        "Navigate to any waiting bench."
+      ],
+      "max_steps": 8,
+      "stages": [
+        {
+          "target_entities": [
+            "waiting_bench_steel",
+            "waiting_bench_steel_clone",
+            "waiting_bench_steel_original",
+            "waiting_bench_steel_original_0",
+            "waiting_bench_steel_original_0_clone",
+            "waiting_bench_steel_original_0_clone_0",
+            "waiting_bench_steel_original_clone"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T005",
+      "level": 1,
+      "instruction": "Go to a cabinet.",
+      "instruction_variants": [
+        "Find a cabinet and move to it.",
+        "Approach one of the cabinets."
+      ],
+      "max_steps": 8,
+      "stages": [
+        {
+          "target_entities": [
+            "kolva_cabinet",
+            "kolva_cabinet_0",
+            "kolva_cabinet_clone"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T006",
+      "level": 1,
+      "instruction": "Go to a potted plant.",
+      "instruction_variants": [
+        "Approach a vase with a plant in it.",
+        "Make your way to a plant pot with greenery."
+      ],
+      "max_steps": 8,
+      "stages": [
+        {
+          "target_entities": [
+            "tall_potted_house_plant",
+            "tall_potted_house_plant_0",
+            "tall_potted_house_plant_clone",
+            "tall_potted_house_plant_clone_0",
+            "tall_potted_house_plant_clone_1",
+            "tall_potted_house_plant_clone_2"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T007",
+      "level": 1,
+      "instruction": "Go to a single-seat chair.",
+      "instruction_variants": [
+        "Approach one of the individual chairs.",
+        "Find a single-seat chair and go to it."
+      ],
+      "max_steps": 8,
+      "stages": [
+        {
+          "target_entities": [
+            "eames_chair_red",
+            "eames_chair_white",
+            "eames_chair_white_0",
+            "eames_chair_white_0_clone",
+            "eames_chair_yellow"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T018",
+      "level": 1,
+      "instruction": "Go to a room door.",
+      "instruction_variants": [
+        "Approach one of the room doors.",
+        "Find a room door and move to it."
+      ],
+      "max_steps": 8,
+      "stages": [
+        {
+          "target_entities": [
+            "room_door_101",
+            "room_door_102"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T019",
+      "level": 1,
+      "instruction": "Go to the shelf.",
+      "instruction_variants": [
+        "Navigate to the shelf.",
+        "Make your way to the shelf."
+      ],
+      "max_steps": 8,
+      "stages": [
+        {
+          "target_entities": [
+            "display_shelf_01"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T003",
+      "level": 2,
+      "instruction": "Go to the red chair.",
+      "instruction_variants": [
+        "Find the red chair and approach it.",
+        "Make your way to the red chair."
+      ],
+      "max_steps": 12,
+      "stages": [
+        {
+          "target_entities": [
+            "eames_chair_red"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T008",
+      "level": 2,
+      "instruction": "Go to the yellow chair.",
+      "instruction_variants": [
+        "Approach the chair that is yellow.",
+        "Find the yellow chair and move to it."
+      ],
+      "max_steps": 12,
+      "stages": [
+        {
+          "target_entities": [
+            "eames_chair_yellow"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T009",
+      "level": 2,
+      "instruction": "Go to a white chair.",
+      "instruction_variants": [
+        "Find a white chair and approach it.",
+        "Navigate to one of the white chairs."
+      ],
+      "max_steps": 12,
+      "stages": [
+        {
+          "target_entities": [
+            "eames_chair_white",
+            "eames_chair_white_0",
+            "eames_chair_white_0_clone"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T021",
+      "level": 2,
+      "instruction": "Go to the blue door.",
+      "instruction_variants": [
+        "Find the blue room door and approach it.",
+        "Navigate to the door that is blue."
+      ],
+      "max_steps": 12,
+      "stages": [
+        {
+          "target_entities": [
+            "room_door_101"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T022",
+      "level": 2,
+      "instruction": "Go to the brown door.",
+      "instruction_variants": [
+        "Make your way to the brown room door.",
+        "Find the door that is brown and go to it."
+      ],
+      "max_steps": 12,
+      "stages": [
+        {
+          "target_entities": [
+            "room_door_102"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T010",
+      "level": 3,
+      "instruction": "Go to a waiting bench near a potted plant.",
+      "instruction_variants": [
+        "Find a waiting bench beside a plant and approach it.",
+        "Navigate to a bench next to a vase with a plant."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "waiting_bench_steel_original_0",
+            "waiting_bench_steel_original_0_clone",
+            "waiting_bench_steel_original_0_clone_0"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T011",
+      "level": 3,
+      "instruction": "Go to a potted plant beside a waiting bench.",
+      "instruction_variants": [
+        "Approach a vase with a plant beside a waiting bench.",
+        "Go to a plant pot near a waiting bench."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "tall_potted_house_plant",
+            "tall_potted_house_plant_clone",
+            "tall_potted_house_plant_clone_0"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T012",
+      "level": 3,
+      "instruction": "Go to the red chair near the round table.",
+      "instruction_variants": [
+        "Approach the red chair beside the table.",
+        "Find the red chair next to the round table and go to it."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "eames_chair_red"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T013",
+      "level": 3,
+      "instruction": "Go to the potted plant near the round table.",
+      "instruction_variants": [
+        "Find the plant near the round table and approach it.",
+        "Go to the vase with a plant near the round table."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "tall_potted_house_plant_clone_2"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T014",
+      "level": 3,
+      "instruction": "Go to a chair beside the round table.",
+      "instruction_variants": [
+        "Approach one of the chairs around the table.",
+        "Find a single-seat chair near the round table and go to it."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "eames_chair_red",
+            "eames_chair_white",
+            "eames_chair_white_0",
+            "eames_chair_white_0_clone",
+            "eames_chair_yellow"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T023",
+      "level": 3,
+      "instruction": "Find a potted plant beside the brown door.",
+      "instruction_variants": [
+        "Go to a plant near the brown room door.",
+        "Approach one of the potted plants next to the brown door."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "tall_potted_house_plant_0",
+            "tall_potted_house_plant_clone_1"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T024",
+      "level": 3,
+      "instruction": "Approach the cabinet near the shelf.",
+      "instruction_variants": [
+        "Go to the cabinet beside the shelf.",
+        "Find the cabinet next to the shelf and approach it."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "kolva_cabinet"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T025",
+      "level": 3,
+      "instruction": "Go to a room door near a cabinet.",
+      "instruction_variants": [
+        "Find a door beside a cabinet and approach it.",
+        "Navigate to a room door next to a cabinet."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "room_door_101"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T026",
+      "level": 3,
+      "instruction": "Find the cabinet beside the blue door.",
+      "instruction_variants": [
+        "Go to the cabinet near the blue room door.",
+        "Approach the cabinet next to the blue door."
+      ],
+      "max_steps": 16,
+      "stages": [
+        {
+          "target_entities": [
+            "kolva_cabinet_0"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T004",
+      "level": 4,
+      "instruction": "Go to the round table, then go to a waiting bench.",
+      "instruction_variants": [
+        "Visit the round table first, then approach a waiting bench.",
+        "Navigate to the table before moving to a waiting bench."
+      ],
+      "max_steps": 20,
+      "stages": [
+        {
+          "target_entities": [
+            "eiffel_32_round_dining_table"
+          ]
+        },
+        {
+          "target_entities": [
+            "waiting_bench_steel",
+            "waiting_bench_steel_clone",
+            "waiting_bench_steel_original",
+            "waiting_bench_steel_original_0",
+            "waiting_bench_steel_original_0_clone",
+            "waiting_bench_steel_original_0_clone_0",
+            "waiting_bench_steel_original_clone"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T015",
+      "level": 4,
+      "instruction": "Go to a cabinet, then go to the round table.",
+      "instruction_variants": [
+        "Visit a cabinet first and then approach the round table.",
+        "Navigate to a cabinet before moving to the round table."
+      ],
+      "max_steps": 20,
+      "stages": [
+        {
+          "target_entities": [
+            "kolva_cabinet",
+            "kolva_cabinet_0",
+            "kolva_cabinet_clone"
+          ]
+        },
+        {
+          "target_entities": [
+            "eiffel_32_round_dining_table"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T016",
+      "level": 4,
+      "instruction": "Go to a waiting bench near a plant, then go to the round table.",
+      "instruction_variants": [
+        "Visit a bench beside a plant before approaching the round table.",
+        "Find a waiting bench next to a potted plant, go to it, and then visit the round table."
+      ],
+      "max_steps": 24,
+      "stages": [
+        {
+          "target_entities": [
+            "waiting_bench_steel_original_0",
+            "waiting_bench_steel_original_0_clone",
+            "waiting_bench_steel_original_0_clone_0"
+          ]
+        },
+        {
+          "target_entities": [
+            "eiffel_32_round_dining_table"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T017",
+      "level": 4,
+      "instruction": "Go to a waiting bench, then the round table, and finally a cabinet.",
+      "instruction_variants": [
+        "Visit a waiting bench first, the round table second, and a cabinet last.",
+        "Navigate to a waiting bench before visiting the table, then finish at a cabinet."
+      ],
+      "max_steps": 28,
+      "stages": [
+        {
+          "target_entities": [
+            "waiting_bench_steel",
+            "waiting_bench_steel_clone",
+            "waiting_bench_steel_original",
+            "waiting_bench_steel_original_0",
+            "waiting_bench_steel_original_0_clone",
+            "waiting_bench_steel_original_0_clone_0",
+            "waiting_bench_steel_original_clone"
+          ]
+        },
+        {
+          "target_entities": [
+            "eiffel_32_round_dining_table"
+          ]
+        },
+        {
+          "target_entities": [
+            "kolva_cabinet",
+            "kolva_cabinet_0",
+            "kolva_cabinet_clone"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T027",
+      "level": 4,
+      "instruction": "Go to the brown door, then visit a waiting bench.",
+      "instruction_variants": [
+        "Approach the brown door before going to a waiting bench.",
+        "Visit the brown room door first, then move to a waiting bench."
+      ],
+      "max_steps": 20,
+      "stages": [
+        {
+          "target_entities": [
+            "room_door_102"
+          ]
+        },
+        {
+          "target_entities": [
+            "waiting_bench_steel",
+            "waiting_bench_steel_clone",
+            "waiting_bench_steel_original",
+            "waiting_bench_steel_original_0",
+            "waiting_bench_steel_original_0_clone",
+            "waiting_bench_steel_original_0_clone_0",
+            "waiting_bench_steel_original_clone"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T028",
+      "level": 4,
+      "instruction": "Visit the shelf, then the round table.",
+      "instruction_variants": [
+        "Go to the shelf before approaching the round table.",
+        "Navigate to the shelf and afterwards head to the round table."
+      ],
+      "max_steps": 24,
+      "stages": [
+        {
+          "target_entities": [
+            "display_shelf_01"
+          ]
+        },
+        {
+          "target_entities": [
+            "eiffel_32_round_dining_table"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T029",
+      "level": 4,
+      "instruction": "Go to the yellow chair, then approach a cabinet.",
+      "instruction_variants": [
+        "Visit the yellow chair first and then go to a cabinet.",
+        "Navigate to the yellow chair before moving to a cabinet."
+      ],
+      "max_steps": 24,
+      "stages": [
+        {
+          "target_entities": [
+            "eames_chair_yellow"
+          ]
+        },
+        {
+          "target_entities": [
+            "kolva_cabinet",
+            "kolva_cabinet_0",
+            "kolva_cabinet_clone"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    },
+    {
+      "task_id": "T030",
+      "level": 4,
+      "instruction": "Go to the blue door, then the brown door, and finally the shelf.",
+      "instruction_variants": [
+        "Visit the blue door first, followed by the brown door and the shelf.",
+        "Navigate to the blue door before visiting the brown door, then finish at the shelf."
+      ],
+      "max_steps": 28,
+      "stages": [
+        {
+          "target_entities": [
+            "room_door_101"
+          ]
+        },
+        {
+          "target_entities": [
+            "room_door_102"
+          ]
+        },
+        {
+          "target_entities": [
+            "display_shelf_01"
+          ]
+        }
+      ],
+      "annotation_status": "PROVISIONAL"
+    }
+  ]
+}

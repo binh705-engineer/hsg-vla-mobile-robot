@@ -1,0 +1,1 @@
+Linux 1e186d8731b1 5.15.0-187-generic #197-Ubuntu SMP Fri Jul 17 19:17:01 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux

@@ -1,0 +1,59 @@
+# ---- Python / môi trường ảo ----
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv*/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---- Kết quả, log, dữ liệu lớn (giữ ở máy / Vast, không đưa lên git) ----
+results/
+vast_results/
+data_iphone/
+deploy_backup_*/
+vast_env/from_vast_hsg_vla_results/
+*.log
+nohup.out
+
+# ---- Trọng số mô hình / checkpoint ----
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.engine
+*.bin
+*.npz
+*.h5
+
+# ---- Dữ liệu thô / media nặng ----
+*.bag
+*.db3
+*.mcap
+*.mp4
+*.mov
+*.zip
+*.tar
+*.tar.gz
+*.run
+
+# ---- Bí mật: khóa SSH, token, file môi trường ----
+.env
+.env.*
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.vast_api_key
+*api_key*
+*token*
+secrets*/
+.git-credentials
+
+# ---- Editor / OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
